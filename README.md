@@ -1,0 +1,1 @@
+# ai-integrated-campus-requirement-platform
